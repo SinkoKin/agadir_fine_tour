@@ -1,0 +1,479 @@
+/* ==========================================================================
+   Agadir Fine Tour — design tokens, reset, typography, primitives
+   ========================================================================== */
+
+:root {
+  --ivory: #f5f0e6;
+  --sand: #d7b98c;
+  --atlantic: #123c46;
+  --terracotta: #a95f3f;
+  --charcoal: #202522;
+  --white: #ffffff;
+  --sage: #7e8972;
+
+  --paper: #fbf7ef;
+
+  --ink: var(--charcoal);
+  --ink-soft: rgba(32, 37, 34, 0.7);
+  --ink-faint: rgba(32, 37, 34, 0.48);
+  --line: rgba(32, 37, 34, 0.16);
+  --line-strong: rgba(32, 37, 34, 0.28);
+
+  --light: var(--ivory);
+  --light-soft: rgba(245, 240, 230, 0.72);
+  --light-faint: rgba(245, 240, 230, 0.48);
+  --line-light: rgba(245, 240, 230, 0.22);
+
+  --font-serif: 'Cormorant Garamond', 'Iowan Old Style', 'Palatino Linotype',
+    Georgia, serif;
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, -apple-system, 'Segoe UI',
+    sans-serif;
+
+  --gutter: clamp(1.25rem, 4.5vw, 4.5rem);
+  --content: 1400px;
+  --section-y: clamp(5rem, 9.5vw, 9rem);
+  --radius: 3px;
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: auto;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--ink);
+  background-color: var(--ivory);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+html.is-scroll-locked,
+body.is-scroll-locked {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+ul,
+ol,
+dl,
+dd,
+dt,
+figure,
+figcaption {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+address {
+  font-style: normal;
+}
+
+::selection {
+  background: var(--sand);
+  color: var(--atlantic);
+}
+
+:focus-visible {
+  outline: 2px solid var(--terracotta);
+  outline-offset: 3px;
+}
+
+/*********** Layout ***********/
+
+.container {
+  width: 100%;
+  max-width: var(--content);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  position: relative;
+  padding-block: var(--section-y);
+}
+
+section[id] {
+  scroll-margin-top: 6rem;
+}
+
+.section--sand {
+  background-color: var(--sand);
+}
+
+.section--dark {
+  background-color: var(--atlantic);
+  color: var(--light);
+}
+
+/*********** Typography ***********/
+
+.display-xl {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(2.85rem, 5.6vw, 5.75rem);
+  line-height: 0.98;
+  letter-spacing: -0.028em;
+  text-wrap: balance;
+}
+
+.display-xl em {
+  color: var(--terracotta);
+  font-style: italic;
+  font-weight: 500;
+}
+
+.featured .display-xl em,
+.gallery .display-xl em,
+.final .display-xl em,
+.section--dark .display-xl em {
+  color: var(--sand);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-sans);
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.eyebrow__dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--terracotta);
+  flex: none;
+}
+
+.eyebrow--light {
+  color: var(--light-soft);
+}
+
+.eyebrow--light .eyebrow__dot {
+  background: var(--sand);
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-top: 1rem;
+  margin-bottom: clamp(2.25rem, 4.5vw, 4rem);
+  border-top: 1px solid var(--line);
+}
+
+.section-head .eyebrow {
+  color: var(--ink-soft);
+}
+
+.section-head__meta {
+  font-family: var(--font-sans);
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  text-align: right;
+}
+
+.section-head--light {
+  border-top-color: var(--line-light);
+}
+
+.section-head--light .eyebrow,
+.section-head--light .section-head__meta {
+  color: var(--light-soft);
+}
+
+.small-note {
+  display: block;
+  max-width: 40ch;
+  margin-top: 1.25rem;
+  padding-left: 0.9rem;
+  border-left: 1px solid var(--terracotta);
+  font-size: 0.6875rem;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+  color: var(--ink-faint);
+}
+
+/*********** Buttons & links ***********/
+
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  min-height: 48px;
+  padding: 0.95rem 1.55rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.35s var(--ease),
+    color 0.35s var(--ease),
+    border-color 0.35s var(--ease),
+    box-shadow 0.35s var(--ease);
+}
+
+.btn svg {
+  flex: none;
+  transition: transform 0.35s var(--ease);
+}
+
+.btn:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.btn--sand {
+  background: var(--sand);
+  color: var(--atlantic);
+}
+
+.btn--sand:hover {
+  background: var(--ivory);
+  color: var(--atlantic);
+}
+
+.btn--dark {
+  background: var(--atlantic);
+  color: var(--ivory);
+}
+
+.btn--dark:hover {
+  background: var(--charcoal);
+  color: var(--ivory);
+}
+
+.btn--ghost {
+  border-color: rgba(245, 240, 230, 0.42);
+  background: rgba(18, 60, 70, 0.12);
+  color: var(--ivory);
+  backdrop-filter: blur(6px);
+}
+
+.btn--ghost:hover {
+  background: var(--ivory);
+  border-color: var(--ivory);
+  color: var(--atlantic);
+}
+
+.btn--small {
+  min-height: 40px;
+  padding: 0.7rem 1.15rem;
+  font-size: 0.625rem;
+}
+
+.btn--block {
+  width: 100%;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--line-strong);
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  line-height: 1.3;
+  color: var(--ink);
+  transition:
+    color 0.3s var(--ease),
+    border-color 0.3s var(--ease);
+}
+
+.text-link svg {
+  flex: none;
+}
+
+.text-link:hover {
+  color: var(--terracotta);
+  border-bottom-color: var(--terracotta);
+}
+
+.text-link--light {
+  color: var(--light);
+  border-bottom-color: var(--line-light);
+}
+
+.text-link--light:hover {
+  color: var(--sand);
+  border-bottom-color: var(--sand);
+}
+
+.text-link--dark {
+  color: var(--atlantic);
+}
+
+/*********** Media ***********/
+
+.media-frame {
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+.media-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/*********** Utility ***********/
+
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 400;
+  transform: translateY(-180%);
+  padding: 0.8rem 1.2rem;
+  background: var(--atlantic);
+  color: var(--ivory);
+  border-radius: var(--radius);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: transform 0.25s var(--ease);
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 350;
+  pointer-events: none;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 220px 220px;
+}
+
+/*********** Motion preferences ***********/
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .js-reveal,
+  .js-reveal-media,
+  .js-parallax {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+}

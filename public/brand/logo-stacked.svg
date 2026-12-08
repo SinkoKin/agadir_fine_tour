@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 228" width="260" height="228" role="img" aria-labelledby="title">
+  <title id="title">Agadir Fine Tour — stacked logo</title>
+  <g transform="translate(86 10) scale(1.8333)">
+    <circle cx="24" cy="24" r="23" fill="#123C46"/>
+    <circle cx="31" cy="16.3" r="5.6" fill="#D7B98C"/>
+    <path d="M1 29.4h46" stroke="#F5F0E6" stroke-opacity=".58" stroke-width=".9"/>
+    <path d="M1 29.4c6.3 0 10.1-8.3 17-8.3s10.4 8.3 17.9 8.3H46Z" fill="#D7B98C"/>
+    <path d="M5.6 36.8c4-2.7 8-2.7 12 0s8 2.7 12 0 8-2.7 12 0" fill="none" stroke="#F5F0E6" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+  <g fill="#123C46" font-family="Manrope, Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="130" y="186" font-size="25" font-weight="600" letter-spacing="9.5">AGADIR</text>
+    <text x="131.5" y="209" font-size="9.5" font-weight="500" letter-spacing="9.8">FINE TOUR</text>
+  </g>
+</svg>
