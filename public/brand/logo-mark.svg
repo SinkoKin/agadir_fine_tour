@@ -1,8 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-labelledby="title">
   <title id="title">Agadir Fine Tour — logo mark</title>
+  <defs>
+    <clipPath id="seal-mark">
+      <circle cx="48" cy="48" r="46"/>
+    </clipPath>
+  </defs>
   <circle cx="48" cy="48" r="46" fill="#123C46"/>
-  <circle cx="62" cy="32.6" r="11.2" fill="#D7B98C"/>
-  <path d="M2 58.8h92" stroke="#F5F0E6" stroke-opacity=".58" stroke-width="1.5"/>
-  <path d="M2 58.8c12.6 0 20.2-16.6 34-16.6s20.8 16.6 35.8 16.6H94Z" fill="#D7B98C"/>
-  <path d="M11.2 73.6c8-5.4 16-5.4 24 0s16 5.4 24 0 16-5.4 24 0" fill="none" stroke="#F5F0E6" stroke-width="2.4" stroke-linecap="round"/>
+  <g clip-path="url(#seal-mark)">
+    <circle cx="62" cy="32.6" r="11.2" fill="#D7B98C"/>
+    <path d="M2 58.8h92" stroke="#F5F0E6" stroke-opacity=".58" stroke-width="1.5"/>
+    <path d="M2 58.8c12.6 0 20.2-16.6 34-16.6s20.8 16.6 35.8 16.6H94Z" fill="#D7B98C"/>
+    <path d="M11.2 73.6c8-5.4 16-5.4 24 0s16 5.4 24 0 16-5.4 24 0" fill="none" stroke="#F5F0E6" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
 </svg>

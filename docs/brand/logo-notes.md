@@ -19,7 +19,15 @@ One horizon holds the whole place: a sun setting into the Atlantic, a dune risin
 | `public/brand/logo-mark.svg` | Avatar, stamp, small applications |
 | `public/brand/logo-monochrome.svg` | One-colour print on light stock |
 | `public/brand/logo-monochrome-light.svg` | One-colour print on dark stock |
+| `public/brand/png/logo-horizontal.png` | 1440 px transparent PNG, ready to share |
+| `public/brand/png/logo-stacked.png` | 900 px transparent PNG |
+| `public/brand/png/logo-mark.png` | 900 × 900 px transparent PNG, avatar-ready |
+| `public/brand/png/logo-monochrome.png` | 1440 px transparent PNG, one colour |
+| `public/brand/png/logo-monochrome-light.png` | 1440 px transparent PNG for dark backgrounds |
 | `public/favicon.svg` | Browser favicon |
+| `docs/brand/logo-sheet.png` | Presentation sheet showing every variant |
+
+The PNG files are generated from the SVG masters with `node scripts/export-logos.mjs` (Chrome + Manrope), so they can be rebuilt whenever a master changes.
 
 The live site draws the horizontal lockup in React (`src/components/Logo.tsx`) so it always stays crisp and inherits the correct tone. The SVG files above are the standalone masters for everything outside the site.
 
