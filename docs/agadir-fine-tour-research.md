@@ -18,16 +18,16 @@ This document records only information found on the official website or supplied
 | Website | https://agadirfine.com/ | Site |
 | WhatsApp / phone | **+212 716 269 283** (`wa.me/212716269283`) | Header CTA, footer, contact page |
 | Email | **agadirfinetour@gmail.com** | Footer, contact page |
-| Instagram | **[@agadir_hiddenkeys](https://www.instagram.com/agadir_hiddenkeys)** | Footer, contact page, homepage |
+| Instagram | **[@agadir_fine_tour](https://www.instagram.com/agadir_fine_tour?cnvx=aTAxY3lhM3NleWpp)** — link supplied by the owner on 9 Dec 2026 | Footer, gallery |
 | Copyright line | © 2026 Agadir Fine Tour | Footer |
 | Languages offered on current site | English, French, German, Italian, Spanish (translation widget) | Footer |
 
 ### Instagram discrepancy
 
-- The brief supplied `instagram.com/agadir_fine_tour`.
-- The official website consistently links to **`instagram.com/agadir_hiddenkeys`** (three separate links).
+- The original brief supplied `instagram.com/agadir_fine_tour`.
+- The official website consistently linked to **`instagram.com/agadir_hiddenkeys`** (three separate links) at research time.
 - Both Instagram URLs were attempted on 8 Dec 2026. Instagram returned a login/consent wall and no usable public post content. **Instagram content was not reviewed.**
-- This build uses the official site’s handle (`@agadir_hiddenkeys`). If the brand has migrated to `@agadir_fine_tour`, the owner should confirm and update `src/data/site.ts`.
+- On 9 Dec 2026 the owner confirmed the correct profile is **`@agadir_fine_tour`** and supplied `https://www.instagram.com/agadir_fine_tour?cnvx=aTAxY3lhM3NleWpp`. The site now uses that exact link in `src/data/site.ts`, the footer, the gallery and the structured data.
 
 ---
 
@@ -217,6 +217,6 @@ Where the new site needs to reference these, it says they are **confirmed on Wha
 
 ## 9. Source limitations
 
-- Instagram was not accessible without login on the research date; no Instagram posts, captions, follower counts, or highlights were reviewed. Any Instagram content in this build is limited to the verified handle link from the official website.
+- Instagram was not accessible without login on the research date; no Instagram posts, captions, follower counts, or highlights were reviewed. The only Instagram item in this build is the owner-confirmed profile link, supplied on 9 Dec 2026.
 - No booking engine, reviews, or live availability data exists on the official site to integrate with.
 - Prices and activity availability should be re-checked with the owner before launch; the site content is centralised in `src/data/activities.ts` for easy updates.

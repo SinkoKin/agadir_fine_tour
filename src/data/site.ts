@@ -5,8 +5,8 @@ export const site = {
   phoneRaw: '+212716269283',
   whatsappNumber: '212716269283',
   email: 'agadirfinetour@gmail.com',
-  instagramHandle: '@agadir_hiddenkeys',
-  instagramUrl: 'https://www.instagram.com/agadir_hiddenkeys',
+  instagramHandle: '@agadir_fine_tour',
+  instagramUrl: 'https://www.instagram.com/agadir_fine_tour?cnvx=aTAxY3lhM3NleWpp',
   siteUrl: 'https://agadirfine.com/',
 } as const
 

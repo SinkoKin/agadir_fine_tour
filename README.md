@@ -72,6 +72,6 @@ Any static host works. Upload the output of `npm run build` (`dist/`) with the s
 
 ## Known limitations
 
-- Instagram content could not be reviewed (login wall). The official site's handle, `@agadir_hiddenkeys`, is linked instead of the handle supplied in the brief; see the research document.
+- Instagram content could not be reviewed (login wall). The owner confirmed the profile link `@agadir_fine_tour` on 9 Dec 2026; the site now uses that exact URL. See the research document.
 - The Paradise Valley photograph is the only official image available and is low resolution (400 × 449); it is used at moderate size and upscaled carefully.
 - Availability, durations, pickup, weather/refund policies and child pricing are not published by the business and are intentionally left to WhatsApp confirmation.
